@@ -1,3 +1,3 @@
 User-agent: *
 Disallow:
-Sitemap: https://alexanth.github.io/sitemap.xml
+Sitemap: https://alexanthis.com/sitemap.xml
